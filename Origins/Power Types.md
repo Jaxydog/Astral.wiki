@@ -1,5 +1,3 @@
-# Power Types
-
 Power Types are what grant functionality to your origins.
 Each power has a type, specified with a `type` field in its JSON file. The power's type defines its supported and / or required fields.
 

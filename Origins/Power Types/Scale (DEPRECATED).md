@@ -1,5 +1,3 @@
-# Scale
-
 [Power Type](https://origins.readthedocs.io/en/1.10.0/types/power_types/)
 
 Modifies the scale(s) of an entity using Pehkui.

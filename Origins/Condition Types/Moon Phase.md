@@ -1,5 +1,3 @@
-# Moon Phase
-
 [Entity Condition Type](https://origins.readthedocs.io/en/1.10.0/types/entity_condition_types/)
 
 Checks for the world's current moon phase.

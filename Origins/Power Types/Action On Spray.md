@@ -1,5 +1,3 @@
-# Action on Spray
-
 [Power Type](https://origins.readthedocs.io/en/1.10.0/types/power_types/)
 
 Executes an action when using any form of spray bottle on a block or entity.

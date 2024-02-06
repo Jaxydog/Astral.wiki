@@ -1,5 +1,3 @@
-# Action Types
-
 Action types, along-side Condition Types, are Origins' way of specifying complex behavior from within data packs.
 They were introduced in version 0.4.1.
 

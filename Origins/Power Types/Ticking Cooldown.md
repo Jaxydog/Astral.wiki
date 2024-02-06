@@ -1,5 +1,3 @@
-# Ticking Cooldown
-
 [Power Type](https://origins.readthedocs.io/en/1.10.0/types/power_types/)
 
 An extension of `origins:cooldown` that has a variety of extra fields added onto it.

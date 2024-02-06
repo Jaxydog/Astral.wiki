@@ -1,5 +1,3 @@
-# Moon Phase
-
 [Data Type](https://origins.readthedocs.io/en/1.10.0/types/data_types/)
 
 A [String](https://origins.readthedocs.io/en/1.10.0/types/data_types/string/) used to represent a phase of the moon.

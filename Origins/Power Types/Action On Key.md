@@ -1,5 +1,3 @@
-# Action on Key
-
 [Power Type](https://origins.readthedocs.io/en/1.10.0/types/power_types/)
 
 An extension of `origins:active_self` that has a variety of extra fields added onto it.

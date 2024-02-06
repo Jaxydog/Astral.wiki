@@ -1,5 +1,3 @@
-# Condition Types
-
 Condition Types, along-side Action Types, are Origins' main way of defining more complex functionality of powers in the new data-driven system.
 They were introduced in version 0.4.0, which is the update that made powers data-driven.
 

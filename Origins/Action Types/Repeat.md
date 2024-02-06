@@ -1,5 +1,3 @@
-# Repeat
-
 [Meta Action Type](https://origins.readthedocs.io/en/1.10.0/types/meta_action_types/)
 
 Repeats the provided action the specified number of times.

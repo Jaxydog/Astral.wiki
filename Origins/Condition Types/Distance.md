@@ -1,5 +1,3 @@
-# Distance
-
 [Entity Condition Type](https://origins.readthedocs.io/en/1.10.0/types/entity_condition_types/)
 
 Compares the entity's current position against a specified target position.

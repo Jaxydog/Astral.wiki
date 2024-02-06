@@ -1,5 +1,3 @@
-# Unobstructed Block in Radius
-
 [Entity Condition Type](https://origins.readthedocs.io/en/1.10.0/types/entity_condition_types/)
 
 Checks whether there are a specified number of blocks that both fulfill the specified block condition *and* are

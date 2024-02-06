@@ -1,5 +1,3 @@
-# Data Types
-
 Data types are used everywhere within JSON files. Every field in JSON has to have a specific type or data format.
 For example, a page about a specific power type tells you which fields are supported and which data types they need to have.
 
